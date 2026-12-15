@@ -1,6 +1,6 @@
 # PYTHON-PROJECT
 
-Python Simple Calculator
+## Python Simple Calculator
 A beginner-friendly calculator built using Python.
 
 Features:
@@ -18,3 +18,6 @@ How to Run:
 
 Author:
   Tooba Sajjad
+
+## 🎯 [Number Guessing Game]
+- (https://github.com/ToobaSajjad512/Python-Projects/blob/main/number_guessing_game.py)
